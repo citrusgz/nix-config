@@ -38,6 +38,7 @@ in
     tree
     vesktop
     vlc
+    wireguard-tools # Necessary for golive-gui to use camera n screenshare on discord
   ] ++ [
     inputs.zen-browser.packages.${system}.default
   ];
